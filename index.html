@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Helvetica Neue", Arial, sans-serif;
+        }
+        /* 顶部导航栏 */
+        nav {
+            background-color: #2c3e50;
+            padding: 15px 20px;
+        }
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+        .nav-title {
+            color: white;
+            font-weight: bold;
+            margin-right: 20px;
+        }
+        .nav-container a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .nav-container a:hover {
+            color: #3498db;
+        }
+        /* 主体内容 */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h1, h2 {
+            color: #27ae60; /* 和截图一样的绿色标题 */
+            margin: 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #27ae60;
+        }
+        /* 头像和个人介绍 */
+        .profile {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #3498db;
+            margin: 20px auto;
+            display: block;
+            object-fit: cover;
+        }
+        .intro {
+            text-align: center;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+        /* 最新动态列表 */
+        .timeline {
+            margin: 30px 0;
+        }
+        .timeline-item {
+            background: #f8f9fa;
+            margin: 10px 0;
+            padding: 12px 15px;
+            border-left: 4px solid #27ae60;
+            border-radius: 0 5px 5px 0;
+        }
+        /* 页脚 */
+        footer {
+            text-align: center;
+            margin: 50px 0 20px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏（和截图完全一致） -->
+    <nav>
+        <div class="nav-container">
+            <span class="nav-title">my-website</span>
+            <a href="index.html">首页</a>
+            <a href="about.html">关于我</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>欢迎来到我的网站</h1>
+        <h2>你好，我是【古振峰】！</h2>
+
+        <!-- 头像和个人介绍 -->
+        <div class="profile">
+            <!-- 这里的头像文件名要和你自己的头像名字一致！ -->
+            <img src="avatar.jpg" alt="我的头像" class="avatar">
+            <div class="intro">
+                <p>我是一名【研究生】，喜欢【你的爱好，比如打羽毛球、玩游戏、摄影】。</p>
+                <p>这是我的个人网站，用来记录我的学习和生活~</p>
+            </div>
+        </div>
+
+        <!-- 最新动态（可以改成你自己的经历） -->
+        <h2>最新动态</h2>
+        <div class="timeline">
+            <div class="timeline-item">2026年5月：完成GitHub课程作业，搭建个人静态网站</div>
+            <div class="timeline-item">2026年5月：学会使用Git管理代码仓库</div>
+            <div class="timeline-item">2026年5月：完成D2RS课程的期末项目</div>
+            <div class="timeline-item">2026年4月：第一次接触HTML和网页制作</div>
+            <div class="timeline-item">2025年9月：进入大学，开始新的学习旅程</div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 【古振峰】 | 用HTML和CSS制作
+    </footer>
+</body>
+</html>
